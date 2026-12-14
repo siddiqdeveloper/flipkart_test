@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Gym App - Home</title>
+</head>
+<body>
+    <button>Login</button>
+ <h1>Gym App Home</h1>
+ <p id="homeMessage">Welcome to the gym application.</p>
+ <a id="detailsLink" href="details.html" target="_blank">
+Google
+ </a>
+ <p>
+ <button id="helpButton" type="button">
+ Open Help Popup
+ </button>
+ </p>
+ <script>
+ document.getElementById('helpButton').addEventListener('click', () => {
+ window.open(
+ 'help.html',
+ 'gymHelp',
+ 'width=600,height=400'
+ );
+ });
+ </script>
+</body>
+</html>
